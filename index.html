@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo Livre</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body class="bg-dark text-white">
+    <!--Header-->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white" href="#">
+                    <img src="img/estilo livre.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                    Barbearia Estilo Livre
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link text-white active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link text-white" href="#">Sobre Nós</a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link text-white" href="#">Serviços</a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link text-white" href="#">Depoimentos</a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link text-white" href="#">Contato</a>
+                        </li>
+                    </ul> 
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--Home-->
+    <section class="py-5">
+        <div class="container">
+            <img src="img/estilo livre banner.png" class="img-fluid rounded mb-5" alt="...">
+            <h1 class="text-center fw-bold mb-5">Seja Bem-Vindo!</h1>
+            <p class="text-center">É um prazer te-lo conosco. Temos diversos profissionais prontos para atende-lo</p>
+        </div>
+    </section>
+    <!--Sobre Nós-->
+    <section class="py-5">
+        <div class="container">
+            <h1 class="text-center fw-bold mb-5">Sobre Nós</h1>
+            <p class="text-center">Somos uma barbearia especializada em cortes modernos, focada na esperiência do cliente.</p>
+            <p class="text-center">Temos mais 50 pontos espalhados por toda a cidade para sua comodidade. </p>
+        </div>
+    </section>
+    <!--Serviços-->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Serviços</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/cabelo.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Corte de Cabelo</h5>
+                            <p class="card-text">Corte de cabelo maquina e tesoura com lavagem do cabelo.</p>
+                            <a href="#" class="btn btn-dark">Agendar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/barba.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Barba</h5>
+                            <p class="card-text">Corte de barba com máquina e tesoura.</p>
+                            <a href="#" class="btn btn-dark">Agendar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="img/sobrancelha.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Sobrancelha</h5>
+                            <p class="card-text">Alinhamento da sobrancelha</p>
+                            <a href="#" class="btn btn-dark">Agendar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Depoimentos-->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center py-5">Depoimentos</h2>
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="img/depoimento1.png" class="d-block w-100 rounded" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="img/depoimento2.png" class="d-block w-100 rounded" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="img/depoimento3.png" class="d-block w-100 rounded" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!--Contato-->
+    <section class="py-5 bg-white text-dark">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Contato</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Nome Completo</label>
+                    <input type="name" class="form-control" id="nome-completo">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Email</label>
+                    <input type="e-mail" class="form-control" id="e-mail">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Digite aqui sua mensagem:</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+                <button class="btn btn-dark w-100">Enviar</button>
+            </form>
+        </div>
+    </section>
+    <!--footer-->
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <p>2025 Barbearia Estilo Livre - Todos os direitos reservados.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
